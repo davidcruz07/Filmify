@@ -1,0 +1,36 @@
+﻿@model BusquedaViewModel
+@{
+    ViewData["Title"] = "Vista de Medios";
+}
+
+<h2 class="mb-4">Medios</h2>
+<div class="row">
+    @foreach (var medio in Model.Medios)
+    {
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+
+            <div class="card h-100 bg-dark text-white">
+
+                <a asp-controller="Medios" asp-action="Detalles" asp-route-id="@medio.MedioId" class="text-decoration-none">
+                    <img src="@medio.PosterUrl" class="card-img-top" alt="@medio.Titulo">
+                    <div class="card-body">
+                        <h5 class="card-title">@medio.Titulo | @medio.FechaEstreno.Year</h5>
+                        <p class="card-text">@medio.Sinopsis</p>
+                    </div>
+                </a>
+
+                <div class="p-2 pt-0">
+                    <form asp-controller="Favoritos" asp-action="Crear" method="post" class="mt-2">
+                        <input type="hidden" name="medioId" value="@medio.MedioId" />
+                        <button type="submit" class="btn btn-sm btn-outline-warning w-100">Añadir a Favoritos</button>
+                    </form>
+
+                    <div class="mt-2">
+                        <a asp-controller="Resenas" asp-action="Crear" asp-route-medioId="@medio.MedioId" class="btn btn-sm btn-outline-light w-100">Añadir una Reseña</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    }
+</div>

@@ -1,0 +1,61 @@
+﻿@model Filmify.Models.RegistroViewModel
+
+@{
+    ViewData["Title"] = "Crear Cuenta";
+}
+
+<div class="container mt-5 d-flex justify-content-center">
+    <div class="card card-pelicula mb-4 bg-transparent">
+        <div class="card-body">
+            <h2 class="card-title mb-3 text-center">Crea tu Cuenta</h2>
+            <p class="text-center text-muted mb-4">Regístrate para que puedas realizar tus reseñas.</p>
+
+            <div asp-validation-summary="ModelOnly" class="alert alert-danger"></div>
+
+            <form asp-action="Registro" asp-controller="Usuarios" method="post">
+
+                <div class="form-floating mb-3">
+                    <input type="text" asp-for="Nombre" class="form-control form-placeholder-green" placeholder="Nombre" />
+                    <label asp-for="Nombre" class="text-black">Nombre</label>
+                    <span asp-validation-for="Nombre" class="text-danger small"></span>
+                </div>
+
+                <div class="form-floating mb-3">
+                    <input type="email" asp-for="Email" class="form-control form-placeholder-green" placeholder="Email" />
+                    <label asp-for="Email" class="text-black">Correo electrónico</label>
+                    <span asp-validation-for="Email" class="text-danger small"></span>
+                </div>
+
+                <div class="form-floating mb-3">
+                    <input type="password" asp-for="Password" class="form-control form-placeholder-green" placeholder="Contraseña" />
+                    <label asp-for="Password" class="text-black">Contraseña</label>
+                    <span asp-validation-for="Password" class="text-danger small"></span>
+                </div>
+
+                <div class="form-floating mb-3">
+                    <input type="password" asp-for="ConfirmPassword" class="form-control form-placeholder-green" placeholder="Confirmar Contraseña" />
+                    <label asp-for="ConfirmPassword" class="text-black">Confirmar contraseña</label>
+                    <span asp-validation-for="ConfirmPassword" class="text-danger small"></span>
+                </div>
+
+                <div class="form-floating mb-4">
+                    <input type="text" asp-for="Bio" class="form-control form-placeholder-green" placeholder="Bio" />
+                    <label asp-for="Bio" class="text-black">Bio</label>
+                    <span asp-validation-for="Bio" class="text-danger small"></span>
+                </div>
+
+                <div class="d-grid gap-2">
+                    <button type="submit" class="btn btn-outline-success">Crear Cuenta</button>
+                    <a class="btn btn-outline-danger" asp-action="Index" asp-controller="Home">Cancelar</a>
+                </div>
+            </form>
+        </div>
+        <div class="card-footer text-center">
+            ¿Ya tienes cuenta? <a asp-controller="Usuarios" asp-action="Login">Iniciar sesión</a>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

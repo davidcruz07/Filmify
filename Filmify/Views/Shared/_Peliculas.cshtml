@@ -1,0 +1,36 @@
+﻿@model IEnumerable<Medio>
+@{
+    ViewData["Title"] = "Vista de Peliculas";
+}
+
+<h2 class="mb-4">Películas</h2>
+<div class="row">
+    @foreach (var pelicula in Model)
+    {
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+
+            <div class="card card-pelicula h-100 bg-dark text-white">
+
+                <a asp-controller="Medios" asp-action="Detalles" asp-route-medioId="@pelicula.MedioId" class="text-decoration-none">
+                    <img src="@pelicula.PosterUrl" class="card-img-top" alt="@pelicula.Titulo">
+                    <div class="card-body">
+                        <h5 class="card-title">@pelicula.Titulo | @pelicula.FechaEstreno.Year</h5>
+                        <p class="card-text">@pelicula.Sinopsis</p>
+                    </div>
+                </a>
+
+                <div class="p-2 pt-0">
+                    <form asp-controller="Favoritos" asp-action="Crear" method="post" class="mt-2">
+                        <input type="hidden" name="medioId" value="@pelicula.MedioId" />
+                        <button type="submit" class="btn btn-sm btn-outline-warning w-100">Añadir a Favoritos</button>
+                    </form>
+
+                    <div class="mt-2">
+                        <a asp-controller="Resenas" asp-action="Crear" asp-route-medioId="@pelicula.MedioId" class="btn btn-sm btn-outline-light w-100">Añadir una Reseña</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    }
+</div>

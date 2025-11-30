@@ -1,0 +1,858 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\josed\\source\\repos\\Filmify\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\servicios\\repositorioresenas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\servicios\\repositorioresenas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\servicios\\repositoriomedios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\servicios\\repositoriomedios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\views\\shared\\_resenasperfil.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\views\\shared\\_resenasperfil.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\controllers\\medioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\controllers\\medioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\models\\medioviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\models\\medioviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\models\\perfilusuarioviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\models\\perfilusuarioviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\views\\usuarios\\perfilpublico.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\views\\usuarios\\perfilpublico.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\controllers\\busquedacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\controllers\\busquedacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\models\\busquedaviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\models\\busquedaviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\models\\registroviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\models\\registroviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\views\\busqueda\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\views\\busqueda\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\views\\usuarios\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\views\\usuarios\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\views\\usuarios\\registro.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\views\\usuarios\\registro.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\views\\usuarios\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\views\\usuarios\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\views\\favoritos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\views\\favoritos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\views\\usuarios\\perfil.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\views\\usuarios\\perfil.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\views\\shared\\_series.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\views\\shared\\_series.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\views\\shared\\_resenasperfilpublico.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\views\\shared\\_resenasperfilpublico.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\views\\shared\\_resenas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\views\\shared\\_resenas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\views\\shared\\_peliculas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\views\\shared\\_peliculas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\views\\shared\\_mediosbusqueda.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\views\\shared\\_mediosbusqueda.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\views\\shared\\_listacomentarios.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\views\\shared\\_listacomentarios.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\views\\resenas\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\views\\resenas\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\views\\resenas\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\views\\resenas\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\views\\medios\\vermedios.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\views\\medios\\vermedios.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\views\\medios\\detalles.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\views\\medios\\detalles.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\servicios\\serviciousuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\servicios\\serviciousuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\servicios\\repositoriousuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\servicios\\repositoriousuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\servicios\\repositoriofavoritos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\servicios\\repositoriofavoritos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\servicios\\repositoriocomentarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\servicios\\repositoriocomentarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\models\\resena.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\models\\resena.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\models\\mediosindexviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\models\\mediosindexviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\models\\medio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\models\\medio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\models\\genero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\models\\genero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\models\\favoritosviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\models\\favoritosviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\models\\favorito.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\models\\favorito.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\models\\crearresenaviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\models\\crearresenaviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\models\\comentario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\models\\comentario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\controllers\\resenascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\controllers\\resenascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|c:\\users\\josed\\source\\repos\\filmify\\filmify\\controllers\\comentarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D86356-B4DD-4EC8-96F5-1ADF0F1C968A}|Filmify\\Filmify.csproj|solutionrelative:filmify\\controllers\\comentarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "ResenasController.cs",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Controllers\\ResenasController.cs",
+              "RelativeDocumentMoniker": "Filmify\\Controllers\\ResenasController.cs",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Controllers\\ResenasController.cs",
+              "RelativeToolTip": "Filmify\\Controllers\\ResenasController.cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAAAIgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T20:48:46.718Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UsuariosController.cs",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Controllers\\UsuariosController.cs",
+              "RelativeDocumentMoniker": "Filmify\\Controllers\\UsuariosController.cs",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Controllers\\UsuariosController.cs",
+              "RelativeToolTip": "Filmify\\Controllers\\UsuariosController.cs",
+              "ViewState": "AgIAAPIAAAAAAAAAAAAAAPQAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T21:19:36.053Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Favoritos\\Index.cshtml",
+              "RelativeDocumentMoniker": "Filmify\\Views\\Favoritos\\Index.cshtml",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Favoritos\\Index.cshtml",
+              "RelativeToolTip": "Filmify\\Views\\Favoritos\\Index.cshtml",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-29T19:41:56.813Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Registro.cshtml",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Usuarios\\Registro.cshtml",
+              "RelativeDocumentMoniker": "Filmify\\Views\\Usuarios\\Registro.cshtml",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Usuarios\\Registro.cshtml",
+              "RelativeToolTip": "Filmify\\Views\\Usuarios\\Registro.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABEAAAB3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-30T10:53:30.79Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Usuarios\\Login.cshtml",
+              "RelativeDocumentMoniker": "Filmify\\Views\\Usuarios\\Login.cshtml",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Usuarios\\Login.cshtml",
+              "RelativeToolTip": "Filmify\\Views\\Usuarios\\Login.cshtml",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-30T09:24:21.175Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RepositorioMedios.cs",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Servicios\\RepositorioMedios.cs",
+              "RelativeDocumentMoniker": "Filmify\\Servicios\\RepositorioMedios.cs",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Servicios\\RepositorioMedios.cs",
+              "RelativeToolTip": "Filmify\\Servicios\\RepositorioMedios.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T10:47:18.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RepositorioResenas.cs",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Servicios\\RepositorioResenas.cs",
+              "RelativeDocumentMoniker": "Filmify\\Servicios\\RepositorioResenas.cs",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Servicios\\RepositorioResenas.cs",
+              "RelativeToolTip": "Filmify\\Servicios\\RepositorioResenas.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAAAIQAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T10:17:02.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "Filmify\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "Filmify\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAABQAAAAAAAAAAAAQwB8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-30T11:00:41.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_ResenasPerfil.cshtml",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Shared\\_ResenasPerfil.cshtml",
+              "RelativeDocumentMoniker": "Filmify\\Views\\Shared\\_ResenasPerfil.cshtml",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Shared\\_ResenasPerfil.cshtml",
+              "RelativeToolTip": "Filmify\\Views\\Shared\\_ResenasPerfil.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-30T09:40:30.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MediosController.cs",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Controllers\\MediosController.cs",
+              "RelativeDocumentMoniker": "Filmify\\Controllers\\MediosController.cs",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Controllers\\MediosController.cs",
+              "RelativeToolTip": "Filmify\\Controllers\\MediosController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T10:33:48.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MedioViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Models\\MedioViewModel.cs",
+              "RelativeDocumentMoniker": "Filmify\\Models\\MedioViewModel.cs",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Models\\MedioViewModel.cs",
+              "RelativeToolTip": "Filmify\\Models\\MedioViewModel.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAACQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T10:46:12.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PerfilUsuarioViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Models\\PerfilUsuarioViewModel.cs",
+              "RelativeDocumentMoniker": "Filmify\\Models\\PerfilUsuarioViewModel.cs",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Models\\PerfilUsuarioViewModel.cs",
+              "RelativeToolTip": "Filmify\\Models\\PerfilUsuarioViewModel.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAABIAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T10:46:17.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PerfilPublico.cshtml",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Usuarios\\PerfilPublico.cshtml",
+              "RelativeDocumentMoniker": "Filmify\\Views\\Usuarios\\PerfilPublico.cshtml",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Usuarios\\PerfilPublico.cshtml",
+              "RelativeToolTip": "Filmify\\Views\\Usuarios\\PerfilPublico.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-30T10:52:58.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BusquedaController.cs",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Controllers\\BusquedaController.cs",
+              "RelativeDocumentMoniker": "Filmify\\Controllers\\BusquedaController.cs",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Controllers\\BusquedaController.cs",
+              "RelativeToolTip": "Filmify\\Controllers\\BusquedaController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAABkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T10:42:27.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BusquedaViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Models\\BusquedaViewModel.cs",
+              "RelativeDocumentMoniker": "Filmify\\Models\\BusquedaViewModel.cs",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Models\\BusquedaViewModel.cs",
+              "RelativeToolTip": "Filmify\\Models\\BusquedaViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T10:44:38.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Filmify\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Filmify\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-30T09:39:17.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Editar.cshtml",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Usuarios\\Editar.cshtml",
+              "RelativeDocumentMoniker": "Filmify\\Views\\Usuarios\\Editar.cshtml",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Usuarios\\Editar.cshtml",
+              "RelativeToolTip": "Filmify\\Views\\Usuarios\\Editar.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-30T09:04:03.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RegistroViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Models\\RegistroViewModel.cs",
+              "RelativeDocumentMoniker": "Filmify\\Models\\RegistroViewModel.cs",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Models\\RegistroViewModel.cs",
+              "RelativeToolTip": "Filmify\\Models\\RegistroViewModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T10:46:39.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Busqueda\\Index.cshtml",
+              "RelativeDocumentMoniker": "Filmify\\Views\\Busqueda\\Index.cshtml",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Busqueda\\Index.cshtml",
+              "RelativeToolTip": "Filmify\\Views\\Busqueda\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-30T09:41:34.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Filmify\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Filmify\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-30T10:52:14.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Perfil.cshtml",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Usuarios\\Perfil.cshtml",
+              "RelativeDocumentMoniker": "Filmify\\Views\\Usuarios\\Perfil.cshtml",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Usuarios\\Perfil.cshtml",
+              "RelativeToolTip": "Filmify\\Views\\Usuarios\\Perfil.cshtml",
+              "ViewState": "AgIAADgAAAAAAAAAAAAAAEcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-30T09:46:22.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "_Series.cshtml",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Shared\\_Series.cshtml",
+              "RelativeDocumentMoniker": "Filmify\\Views\\Shared\\_Series.cshtml",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Shared\\_Series.cshtml",
+              "RelativeToolTip": "Filmify\\Views\\Shared\\_Series.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-30T10:52:10.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "_Resenas.cshtml",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Shared\\_Resenas.cshtml",
+              "RelativeDocumentMoniker": "Filmify\\Views\\Shared\\_Resenas.cshtml",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Shared\\_Resenas.cshtml",
+              "RelativeToolTip": "Filmify\\Views\\Shared\\_Resenas.cshtml",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAAAAgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-30T09:04:40.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "_Peliculas.cshtml",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Shared\\_Peliculas.cshtml",
+              "RelativeDocumentMoniker": "Filmify\\Views\\Shared\\_Peliculas.cshtml",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Shared\\_Peliculas.cshtml",
+              "RelativeToolTip": "Filmify\\Views\\Shared\\_Peliculas.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAA0AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-30T09:39:35.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "_ResenasPerfilPublico.cshtml",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Shared\\_ResenasPerfilPublico.cshtml",
+              "RelativeDocumentMoniker": "Filmify\\Views\\Shared\\_ResenasPerfilPublico.cshtml",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Shared\\_ResenasPerfilPublico.cshtml",
+              "RelativeToolTip": "Filmify\\Views\\Shared\\_ResenasPerfilPublico.cshtml",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-30T09:41:12.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "_MediosBusqueda.cshtml",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Shared\\_MediosBusqueda.cshtml",
+              "RelativeDocumentMoniker": "Filmify\\Views\\Shared\\_MediosBusqueda.cshtml",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Shared\\_MediosBusqueda.cshtml",
+              "RelativeToolTip": "Filmify\\Views\\Shared\\_MediosBusqueda.cshtml",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-30T10:51:47.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Filmify\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Filmify\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAANMAAAAAAAAAAAAAALsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-30T09:28:17.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Editar.cshtml",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Resenas\\Editar.cshtml",
+              "RelativeDocumentMoniker": "Filmify\\Views\\Resenas\\Editar.cshtml",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Resenas\\Editar.cshtml",
+              "RelativeToolTip": "Filmify\\Views\\Resenas\\Editar.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-30T09:07:59.897Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Crear.cshtml",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Resenas\\Crear.cshtml",
+              "RelativeDocumentMoniker": "Filmify\\Views\\Resenas\\Crear.cshtml",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Resenas\\Crear.cshtml",
+              "RelativeToolTip": "Filmify\\Views\\Resenas\\Crear.cshtml",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAAACgAAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-30T10:15:44.88Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "_ListaComentarios.cshtml",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Shared\\_ListaComentarios.cshtml",
+              "RelativeDocumentMoniker": "Filmify\\Views\\Shared\\_ListaComentarios.cshtml",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Shared\\_ListaComentarios.cshtml",
+              "RelativeToolTip": "Filmify\\Views\\Shared\\_ListaComentarios.cshtml",
+              "ViewState": "AgIAAJ0AAAAAAAAAAAAAAKYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-29T23:45:14.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "VerMedios.cshtml",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Medios\\VerMedios.cshtml",
+              "RelativeDocumentMoniker": "Filmify\\Views\\Medios\\VerMedios.cshtml",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Medios\\VerMedios.cshtml",
+              "RelativeToolTip": "Filmify\\Views\\Medios\\VerMedios.cshtml",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-30T10:48:15.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ServicioUsuarios.cs",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Servicios\\ServicioUsuarios.cs",
+              "RelativeDocumentMoniker": "Filmify\\Servicios\\ServicioUsuarios.cs",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Servicios\\ServicioUsuarios.cs",
+              "RelativeToolTip": "Filmify\\Servicios\\ServicioUsuarios.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T10:47:38.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Detalles.cshtml",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Medios\\Detalles.cshtml",
+              "RelativeDocumentMoniker": "Filmify\\Views\\Medios\\Detalles.cshtml",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Views\\Medios\\Detalles.cshtml",
+              "RelativeToolTip": "Filmify\\Views\\Medios\\Detalles.cshtml",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAAACYAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-30T07:43:46.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "RepositorioFavoritos.cs",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Servicios\\RepositorioFavoritos.cs",
+              "RelativeDocumentMoniker": "Filmify\\Servicios\\RepositorioFavoritos.cs",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Servicios\\RepositorioFavoritos.cs",
+              "RelativeToolTip": "Filmify\\Servicios\\RepositorioFavoritos.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T10:47:11.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "RepositorioUsuarios.cs",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Servicios\\RepositorioUsuarios.cs",
+              "RelativeDocumentMoniker": "Filmify\\Servicios\\RepositorioUsuarios.cs",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Servicios\\RepositorioUsuarios.cs",
+              "RelativeToolTip": "Filmify\\Servicios\\RepositorioUsuarios.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAAAGgAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T08:47:11.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "RepositorioComentarios.cs",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Servicios\\RepositorioComentarios.cs",
+              "RelativeDocumentMoniker": "Filmify\\Servicios\\RepositorioComentarios.cs",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Servicios\\RepositorioComentarios.cs",
+              "RelativeToolTip": "Filmify\\Servicios\\RepositorioComentarios.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T10:46:56.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "Filmify\\Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Models\\Usuario.cs",
+              "RelativeToolTip": "Filmify\\Models\\Usuario.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T10:46:51.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Resena.cs",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Models\\Resena.cs",
+              "RelativeDocumentMoniker": "Filmify\\Models\\Resena.cs",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Models\\Resena.cs",
+              "RelativeToolTip": "Filmify\\Models\\Resena.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T10:21:19.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "MediosIndexViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Models\\MediosIndexViewModel.cs",
+              "RelativeDocumentMoniker": "Filmify\\Models\\MediosIndexViewModel.cs",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Models\\MediosIndexViewModel.cs",
+              "RelativeToolTip": "Filmify\\Models\\MediosIndexViewModel.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T10:46:10.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Medio.cs",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Models\\Medio.cs",
+              "RelativeDocumentMoniker": "Filmify\\Models\\Medio.cs",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Models\\Medio.cs",
+              "RelativeToolTip": "Filmify\\Models\\Medio.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T10:46:04.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Models\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "Filmify\\Models\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Models\\LoginViewModel.cs",
+              "RelativeToolTip": "Filmify\\Models\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T10:46:00.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Genero.cs",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Models\\Genero.cs",
+              "RelativeDocumentMoniker": "Filmify\\Models\\Genero.cs",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Models\\Genero.cs",
+              "RelativeToolTip": "Filmify\\Models\\Genero.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T10:45:57.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "FavoritosViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Models\\FavoritosViewModel.cs",
+              "RelativeDocumentMoniker": "Filmify\\Models\\FavoritosViewModel.cs",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Models\\FavoritosViewModel.cs",
+              "RelativeToolTip": "Filmify\\Models\\FavoritosViewModel.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T10:45:51.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Favorito.cs",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Models\\Favorito.cs",
+              "RelativeDocumentMoniker": "Filmify\\Models\\Favorito.cs",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Models\\Favorito.cs",
+              "RelativeToolTip": "Filmify\\Models\\Favorito.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T10:45:46.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Filmify\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Filmify\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T10:45:42.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "CrearResenaViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Models\\CrearResenaViewModel.cs",
+              "RelativeDocumentMoniker": "Filmify\\Models\\CrearResenaViewModel.cs",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Models\\CrearResenaViewModel.cs",
+              "RelativeToolTip": "Filmify\\Models\\CrearResenaViewModel.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T10:44:58.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Comentario.cs",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Models\\Comentario.cs",
+              "RelativeDocumentMoniker": "Filmify\\Models\\Comentario.cs",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Models\\Comentario.cs",
+              "RelativeToolTip": "Filmify\\Models\\Comentario.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T10:44:37.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Filmify\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Filmify\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T10:43:31.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ComentariosController.cs",
+              "DocumentMoniker": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Controllers\\ComentariosController.cs",
+              "RelativeDocumentMoniker": "Filmify\\Controllers\\ComentariosController.cs",
+              "ToolTip": "C:\\Users\\josed\\source\\repos\\Filmify\\Filmify\\Controllers\\ComentariosController.cs",
+              "RelativeToolTip": "Filmify\\Controllers\\ComentariosController.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAAAFIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T10:09:19.425Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

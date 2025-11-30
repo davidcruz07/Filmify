@@ -1,0 +1,77 @@
+﻿@model Filmify.Models.MedioViewModel
+
+@{
+    ViewData["Title"] = @Model.Titulo; 
+}
+
+<div class="background-blur-container" style="background-image: url('@Model.PosterUrl');">
+
+    <div class="foreground-content">
+
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card  card-pelicula">
+                        <img src="@Model.PosterUrl" class="img-fluid rounded shadow-lg" alt="Póster de @Model.Titulo" style="width: 100%; height: auto; object-fit: cover;">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">@Model.Titulo</h5>
+                            @if (Model.CalificacionPromedio > 0)
+                            {
+                                <p class="card-text">⭐ Calificación: @Model.CalificacionPromedio.ToString("F1")</p>
+                            }
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-8">
+                    <div class="card card-pelicula">
+                        <div class="card-header bg-primary text-white">
+                            <h4 class="mb-0">Información General</h4>
+                        </div>
+                        <div class="card-body">
+                            <dl class="row">
+                                <dt class="col-sm-3">Título:</dt>
+                                <dd class="col-sm-9">@Model.Titulo</dd>
+
+                                <dt class="col-sm-3">Año:</dt>
+                                <dd class="col-sm-9">@Model.AnioLanzamiento</dd>
+
+                            <dt class="col-sm-3">Puntuación Promedio:</dt>
+                            <dd class="col-sm-9">@Model.CalificacionPromedio ⭐</dd>
+
+                                <dt class="col-sm-3">Géneros:</dt>
+                                <dd class="col-sm-9">
+                                    @if (Model.Generos != null && Model.Generos.Any())
+                                    {
+                                        @(string.Join(", ", Model.Generos))
+                                    }
+                                    else
+                                    {
+                                        @:Desconocido
+                                    }
+                                </dd>
+
+                                <dt class="col-sm-3">Descripción:</dt>
+                                <dd class="col-sm-9">@Model.Sinopsis</dd>
+                            </dl>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mt-4">
+                <div class="col-12">
+                    <div class="card shadow-sm">
+                        <div class="card-header bg-warning text-dark">
+                            <h4 class="mb-0">Reseñas de Usuarios</h4>
+                        </div>
+                        <partial name="_Resenas" model="Model.Resenas" />
+
+                        <div class="card-footer text-center">
+                            <a asp-controller="Resenas" asp-action="Crear" asp-route-medioId="@Model.MedioId" class="btn btn-primary">Escribir una reseña</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </div>
+
+</div>

@@ -1,0 +1,69 @@
+﻿@using System.Security.Claims
+@model IEnumerable<Filmify.Models.ResenaViewModel>
+
+@if (Model != null && Model.Any())
+{
+    @foreach (var resena in Model)
+    {
+        <div class="card card-pelicula mb-4">
+            <div class="card-body">
+                @if (User.Identity.IsAuthenticated && resena.UsuarioId == int.Parse(User.FindFirstValue(ClaimTypes.NameIdentifier) ?? "0"))
+                {
+                    <div class="dropdown position-absolute top-0 end-0">
+
+                        <button class="btn btn-sm"
+                                type="button"
+                                data-bs-toggle="dropdown"
+                                aria-expanded="false"
+                                title="Opciones">
+                            <i class="bi bi-three-dots-vertical fs-5"></i>
+                        </button>
+
+                        <ul class="dropdown-menu">
+                            <li>
+                                <a class="dropdown-item"
+                                   asp-controller="Resenas"
+                                   asp-action="Editar"
+                                   asp-route-resenaId="@resena.ResenaId">
+                                    @Html.AntiForgeryToken()
+                                    <input type="hidden" name="returnUrl" value="@Context.Request.Path@Context.Request.QueryString" />
+                                    <i class="bi bi-pencil me-2"></i> Editar
+                                </a>
+                            </li>
+                            <li>
+                                <form asp-controller="Resenas"
+                                      asp-action="Borrar"
+                                      method="post"
+                                      asp-route-resenaId="@resena.ResenaId">
+                                    <input type="hidden" name="returnUrl" value="@Context.Request.Path@Context.Request.QueryString" />
+                                    @Html.AntiForgeryToken()
+                                    <button type="submit"
+                                            class="dropdown-item text-danger"
+                                            onclick="return confirm('¿Estás seguro de que quieres eliminar esta resena?');">
+                                        <i class="bi bi-trash me-2"></i> Eliminar
+                                    </button>
+                                </form>
+                            </li>
+                        </ul>
+                    </div>
+                }
+                <a asp-controller="Medios" asp-action="Detalles" asp-route-medioId="@resena.MedioId" class="text-decoration-none">
+                    <h5 class="card-title text-warning">
+                        @resena.TituloMedio
+                    </h5>
+                </a>
+
+                <p>⭐ Calificación: @resena.Calificacion / 5</p>
+
+                <p class="card-text">@resena.Texto</p>
+
+                <small class="text-muted">Publicado el @resena.FechaCreacion.ToShortDateString()</small>
+
+            </div>
+        </div>
+    }
+}
+else
+{
+    <p class="text-white-50">No has escrito ninguna reseña hasta ahora. ¡Anímate a compartir tu opinión!</p>
+}

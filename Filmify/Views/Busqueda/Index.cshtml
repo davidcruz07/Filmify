@@ -1,0 +1,44 @@
+﻿@model BusquedaViewModel
+
+<h2>Resultados para: "@Model.Busqueda"</h2>
+
+@if (Model.Usuarios.Any())
+{
+    <h3>Usuarios</h3>
+        @foreach (var u in Model.Usuarios)
+        {
+         <a asp-controller="Usuarios" asp-action="PerfilPublico" asp-route-usuarioId="@u.UsuarioId" class="text-decoration-none">
+            <div class="card card-pelicula mb-4">
+                <div class="card-body pt-0 pb-3" style="min-height: 120px;">
+                    @{var fotoPerfil = u.PerfilURL;}
+                    @if (!string.IsNullOrWhiteSpace(fotoPerfil))
+                    {
+                            <img src="@fotoPerfil"
+                                 class="rounded-circle border border-2 border-secondary"
+                                 style="width: 50px; height: 50px; object-fit: cover;"
+                                 alt="Foto de Perfil" />
+
+                    }
+
+                    else
+                    {
+                            <i class="fa-solid fa-circle-user fa-2x text-light" style="font-size: 50px;"></i>
+                    }
+                    <h4>@u.Nombre </h4>
+
+                    <hr />
+                    <h5>@u.Bio</h5>
+                </div>
+            </div>
+         </a>
+        }
+}
+
+@if (Model.Medios != null && Model.Medios.Any())
+{
+    @await Html.PartialAsync("_MediosBusqueda", Model)
+}
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

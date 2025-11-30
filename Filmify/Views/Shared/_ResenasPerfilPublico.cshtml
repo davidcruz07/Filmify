@@ -1,0 +1,28 @@
+﻿@model IEnumerable<Filmify.Models.ResenaViewModel>
+
+@if (Model != null && Model.Any())
+{
+    @foreach (var resena in Model)
+    {
+        <div class="card mb-3 bg-dark text-white shadow-sm border-secondary">
+            <div class="card-body">
+
+                <h5 class="card-title text-warning">
+                    @resena.TituloMedio
+                </h5>
+
+                <p>⭐ Calificación: @resena.Calificacion / 5</p>
+
+                <p class="card-text">@resena.Texto</p>
+
+                <small class="text-muted">Publicado el @resena.FechaCreacion.ToShortDateString()</small>
+
+                <hr class="my-2 bg-secondary" />
+            </div>
+        </div>
+    }
+}
+else
+{
+    <p class="text-white-50">No ha escrito ninguna reseña hasta ahora.</p>
+}

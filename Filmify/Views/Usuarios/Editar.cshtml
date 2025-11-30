@@ -1,0 +1,61 @@
+﻿@model PerfilUsuarioViewModel
+
+
+@{
+	ViewData["Title"] = "Editar Cuenta";
+
+}
+
+<h1>Editar Cuenta: @Model.Nombre</h1>
+
+<div asp-validation-summary="ModelOnly" class="text-danger"></div>
+<div class="card card-pelicula mb-4 bg-transparent">
+    <form asp-action="Editar" method="post">
+        <div>
+            <label>Nombre:</label>
+            <input asp-for="Nombre" class="form-control" />
+        </div>
+        <div>
+            <label>Bio:</label>
+            <textarea asp-for="Bio" class="form-control"></textarea>
+        </div>
+        <div>
+            <label>Película Destacada:</label>
+            <select asp-for="PeliculaMedioId" asp-items="Model.PeliculasFavoritas" class="form-control">
+                <option value="">Selecciona una</option>
+            </select>
+        </div>
+        <div>
+            <label>Serie Destacada:</label>
+            <select asp-for="SerieMedioId" asp-items="Model.SeriesFavoritas" class="form-control">
+                <option value="">Selecciona una</option>
+            </select>
+        </div>
+            <div>
+            <label>URL de tu foto de perfil (OPCIONAL):</label>
+            <input asp-for="PerfilURL" class="form-control" />
+        </div>
+        <div>
+            <label>URL de tu foto de portada (OPCIONAL):</label>
+            <input asp-for="PortadaURL" class="form-control" />
+        </div>
+
+        <br />
+        <div class="d-flex justify-content-start gap-3 mt-4">
+
+            <div class="d-grid" style="min-width: 140px;">
+                <button type="submit" class="btn btn-primary w-100">Guardar</button>
+            </div>
+
+            <div class="d-grid" style="min-width: 140px;">
+                <a asp-controller="Usuarios" asp-action="Perfil" asp-route-usuarioId="@Model.UsuarioId" class="btn btn-outline-secondary w-100">Cancelar</a>
+            </div>
+        </div>
+        <br />
+
+    </form>
+</div>
+
+@section Scripts {
+	<partial name="_ValidationScriptsPartial" />
+}

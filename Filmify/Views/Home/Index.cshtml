@@ -1,0 +1,15 @@
+﻿@model MediosIndexViewModel
+@{
+
+    ViewData["Title"] = "Home";
+}
+
+<h1 class="align-content-center">Bienvenido</h1>
+
+<partial name="_Peliculas" model="Model.Peliculas" />
+
+<partial name="_Series" model="Model.Series" />
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

@@ -1,0 +1,96 @@
+﻿@model Filmify.Models.FavoritosViewModel.FavoritosIndexViewModel
+@{
+    ViewData["Title"] = "Favoritos";
+}
+<h2>Películas Favoritas</h2>
+<div class="card-body">
+    <div class="card card-pelicula mb-4">
+        <table class="table table-sm text-white">
+            <thead>
+                <tr>
+                    <th>Ordenar</th>
+                    <th>Título</th>
+                </tr>
+            </thead>
+            <tbody id="reordenable-peliculas">
+                @foreach (var fav in Model.PeliculasFavoritas)
+                {
+                    <tr>
+                        <td>
+                            <input type="hidden" value="@fav.MedioId" class="ids" />
+                            <img src="@fav.PosterUrl" width="50" />
+                        </td>
+                        <td>@fav.Titulo</td>
+                        <td class="text-end align-middle">
+                            <form asp-controller="Favoritos" asp-action="Borrar" method="post">
+
+                                <input type="hidden" name="medioId" value="@fav.MedioId" />
+
+                                <button type="submit" class="btn btn-danger btn-sm">
+                                    <i class="bi bi-heartbreak-fill"></i> Eliminar
+                                </button>
+                            </form>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+<div/>
+
+<h2>Series Favoritas</h2>
+<div class="card-body">
+    <div class="card card-pelicula mb-4">
+        <table class="table table-sm text-white">
+            <thead>
+                <tr>
+                    <th>Ordenar</th>
+                    <th>Título</th>
+                </tr>
+            </thead>
+            <tbody id="reordenable-series">
+                @foreach (var fav in Model.SeriesFavoritas)
+                {
+                    <tr>
+                        <td>
+                            <input type="hidden" value="@fav.MedioId" class="ids" />
+                            <img src="@fav.PosterUrl" width="50" />
+                        </td>
+                        <td>@fav.Titulo</td>
+                        <td class="text-end align-middle">
+                            <form asp-controller="Favoritos" asp-action="Borrar" method="post">
+
+                                <input type="hidden" name="medioId" value="@fav.MedioId" />
+
+                                <button type="submit" class="btn btn-danger btn-sm">
+                                    <i class="bi bi-heartbreak-fill"></i> Eliminar
+                                </button>
+                            </form>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+@section Scripts {
+    <script>
+        async function setupSortable(idElemento, urlOrdenar) {
+            $("#" + idElemento).sortable({
+                stop: async function (e, ui){
+                    const ids = $("#" + idElemento + " .ids").map(function(){ return $(this).val(); }).get();
+                    await fetch(urlOrdenar, {
+                        method: 'POST',
+                        body: JSON.stringify(ids),
+                        headers: { 'Content-Type': 'application/json' }
+                    });
+                }
+            });
+        }
+
+        $(function(){
+            setupSortable("reordenable-peliculas", '@Url.Action("OrdenarPeliculas")');
+            setupSortable("reordenable-series", '@Url.Action("OrdenarSeries")');
+        });
+    </script>
+}

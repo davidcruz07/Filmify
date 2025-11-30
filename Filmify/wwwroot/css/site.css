@@ -1,0 +1,236 @@
+﻿html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.navbar.fixed-top {
+    z-index: 1100 !important;
+}
+
+.main-content-offset {
+    padding-top: 50px; /* Ajusta si tu navbar es más alto */
+}
+
+
+main { /* Asumiendo que tu contenido principal está dentro de la etiqueta <main> */
+    /* Da un margen superior que sea al menos tan alto como la navbar */
+    margin-top: 65px;
+}
+
+/* Si usas un div con la clase 'container' directamente después de la navbar */
+.container:first-of-type {
+    padding-top: 65px;
+}
+/* Para hacer la barra completamente transparente */
+.navbar-transparent {
+    background-color: transparent !important;
+    /* Opcional: Para darle un efecto 'frosted glass' sutil (necesita más configuración CSS) */
+    /* backdrop-filter: blur(5px); */
+}
+
+/* Opcional: Si quieres una ligera opacidad (semi-transparente) */
+.navbar-semi-transparent {
+    background-color: rgba(18, 18, 18, 0.8) !important; /* El color de fondo oscuro con 80% de opacidad */
+}
+/* ------------------------------------------------ */
+/* 1. BASE: FONDO OSCURO Y TIPOGRAFÍA GENERAL       */
+/* ------------------------------------------------ */
+body {
+    background-color: #121212; /* El color de fondo oscuro de Letterboxd */
+    color: #F8F8F8; /* Texto blanco suave */
+    font-family: 'Inter', sans-serif; /* Fuente moderna y limpia */
+    min-height: 100vh;
+}
+
+/* Para las tarjetas de listado de películas (como Inception, Matrix, etc.) */
+.card-pelicula {
+    background-color: #1E1E1E !important; /* Gris oscuro sutilmente diferente al body */
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4); /* Sombra suave para darle profundidad */
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+    .card-pelicula:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.8); /* Sombra más fuerte en hover */
+    }
+
+.form-placeholder-green::placeholder {
+    color: white !important; /* Verde oscuro (Green), legible en blanco */
+    opacity: 0.6; /* Sutil */
+}
+
+
+/* Restablece el color de los encabezados (h1, h2, etc.) */
+h1, h2, h3, h4, h5, h6 {
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+/* ------------------------------------------------ */
+/* 2. ENLACES Y ACENTO DE COLOR                     */
+/* ------------------------------------------------ */
+/* Define un color de acento principal (ej. azul de neón o púrpura) */
+a {
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #D3D3D3;
+}
+
+/* ------------------------------------------------ */
+/* 3. CLASES DE RESALTE (Estrellas, Botones)        */
+/* ------------------------------------------------ */
+.calificacion-estrella {
+    color: gold; /* Color dorado para las estrellas */
+    font-size: 1.2rem;
+}
+
+/* Aplica una sombra moderna a todos los botones */
+.btn {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    border-radius: 0.5rem;
+}
+
+.bg-filmify-custom {
+    background-color: #001e3f !important; /* Tu color específico */
+
+}
+
+
+.background-blur-container {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    /* No hay background-image aquí */
+}
+
+    .background-blur-container::before {
+        content: '';
+        position: fixed; /* Fija el pseudoelemento al viewport */
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image: inherit; /* Hereda la imagen de fondo del padre (del style del paso 1) */
+        background-size: cover;
+        background-position: center center;
+        background-repeat: no-repeat;
+        z-index: -1; /* Lo más importante: lo pone detrás del contenido */
+        /* Aplicar el filtro de desenfoque */
+        filter: blur(8px); /* Ajusta este valor (ej. 5px, 10px, etc.) para controlar el desenfoque */
+        transform: scale(1.02); /* Escalar ligeramente para evitar bordes blancos causados por el blur */
+    }
+
+/* Estilo del contenido frontal, igual que el paso 2 */
+.foreground-content {
+    position: relative;
+    z-index: 1;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.9);
+    min-height: 100vh;
+}}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+/* Opcional: Si tienes un footer fijo, puedes apuntar a él directamente, 
+   pero cambiar el padding del body es lo más simple. */
+footer {
+    /* Si tu footer usa 'position: fixed' */
+    /* Asegúrate de que tenga una altura definida */
+    height: 50px;
+}
+.btn {
+    text-decoration: none !important; /* !important asegura que anule otras reglas */
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #4CAF50 !important;
+    opacity: 0.5; /* Necesario para Firefox, que le da un opacity bajo por defecto */
+}
+
+input::-webkit-input-placeholder,
+textarea::-webkit-input-placeholder { /* Chrome, Edge, Safari */
+    color: #4CAF50 !important;
+    opacity: 0.5;
+}
+
+input:-moz-placeholder,
+textarea:-moz-placeholder { /* Firefox 18- */
+    color: #4CAF50 !important;
+    opacity: 0.5;
+}
+
+input::-moz-placeholder,
+textarea::-moz-placeholder { /* Firefox 19+ */
+    color: #4CAF50 !important;
+    opacity: 0.5;
+}
+
+input:-ms-input-placeholder,
+textarea:-ms-input-placeholder { /* Internet Explorer 10+ */
+    color: #4CAF50 !important;
+    opacity: 0.5;
+}
+
+.bg-light, .bg-white, .card, .container {
+    background-color: #121212 !important; /* Fuerza el fondo oscuro en contenedores */
+    color: #F8F8F8 !important; /* Fuerza el texto claro */
+    border: none !important; /* Elimina todos los bordes por defecto */
+}
+
+/* Si el color del texto sigue siendo azul, fuerzalo a blanco o al color deseado */
+.btn-outline-light {
+    color: #f8f9fa !important; /* Color blanco para btn-outline-light */
+}
+
+    /* Cuando el mouse pasa por encima (hover), asegúrate que también mantenga el color */
+.btn-outline-light:hover {
+        color: #212529 !important; /* Color oscuro al hover, según el estilo de Bootstrap */
+}
+
+/* Ocultar los radio buttons nativos */
+.rating-stars input {
+    display: none;
+}
+
+/* Estilo por defecto de las estrellas (vacías) */
+.rating-stars label {
+    font-size: 2rem; /* Tamaño de la estrella */
+    color: #ccc; /* Color gris para estrella vacía */
+    cursor: pointer;
+    float: right; /* Hace que se listen de derecha a izquierda (necesario para el CSS trick) */
+}
+
+    /* Estilo para la estrella cuando el usuario pasa el ratón por encima (hover) */
+    .rating-stars label:hover,
+    .rating-stars label:hover ~ label {
+        color: gold; /* Color dorado al pasar el ratón */
+    }
+
+/* Estilo para la estrella seleccionada y las anteriores */
+.rating-stars input:checked ~ label {
+    color: gold; /* Color dorado para la estrella seleccionada y las de menor valor */
+}
+
+/* Usar el contenido de un icono de estrella (ej. si usas Font Awesome) */
+/* Si no usas Font Awesome, puedes usar el carácter Unicode  */
+.rating-stars label::before {
+    content: '★'; /* Carácter Unicode para la estrella */
+    margin: 0 2px;
+}

@@ -1,0 +1,71 @@
+﻿@model Filmify.Models.PerfilUsuarioViewModel
+@{
+    ViewData["Title"] = "Perfil Publico";
+}
+
+<div class="container-fluid p-0 mb-5">
+
+    <div class="card card-pelicula mb-4">
+
+        <div class="card-header p-0" style="height: 250px; overflow: hidden; position: relative;">
+            <img src="@(string.IsNullOrEmpty(Model.PortadaURL) ? Url.Content("https://i.pinimg.com/736x/0a/df/57/0adf57dc78dcd1e024d5661b67dbd3ba.jpg") : Model.PortadaURL)"
+                 alt="Foto de Portada"
+                 class="w-100 h-100"
+                 style="object-fit: cover; filter: brightness(70%);">
+        </div>
+
+        <div class="card-body pt-0 pb-3" style="min-height: 120px;">
+            <div class="row align-items-center">
+
+                <div class="col-auto">
+                    <img src="@(string.IsNullOrEmpty(Model.PerfilURL) ? "https://i.pinimg.com/736x/d9/d8/8e/d9d88e3d1f74e2b8ced3df051cecb81d.jpg" : Model.PerfilURL)"
+                         alt="Foto de Perfil"
+                         class="rounded-circle border border-5 border-dark shadow-lg"
+                         style="width: 150px; height: 150px; object-fit: cover; margin-top: -75px; z-index: 10; position: relative;"> 
+                </div>
+
+                <div class="col-12 col-md-auto me-auto pb-2">
+                    <h2 class="mb-0 text-white">@Model.Nombre</h2>
+                    <p class="text-muted small mb-0">Miembro de Filmify</p>
+                </div>
+            </div>
+
+            <hr class="mt-2 mb-0 bg-secondary" />
+
+        </div>
+    </div>
+</div>
+
+
+<div class="container pb-5">
+    <div class="row">
+
+        <div class="col-lg-4">
+
+            <div class="card card-pelicula mb-4">
+                <div class="card-body">
+                    <h5 class="text-warning">Biografía</h5>
+                    <hr class="bg-secondary" />
+                    <p class="card-text">
+                        @(string.IsNullOrEmpty(Model.Bio) ? "Aún no ha escrito una biografía." : Model.Bio)
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+
+        <div class="col-lg-8">
+
+            <h3 class="mb-4 d-flex justify-content-between align-items-center">
+                Mis Reseñas
+                <span class="badge bg-warning text-dark">
+                    @(Model.Resenas?.Count() ?? 0)
+                </span>
+            </h3>
+
+            <partial name="_ResenasPerfil" model="Model.Resenas" />
+
+        </div>
+    </div>
+</div>

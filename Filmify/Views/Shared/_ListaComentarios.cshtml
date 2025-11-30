@@ -1,0 +1,171 @@
+﻿@model IEnumerable<Filmify.Models.Comentario>
+
+@using System.Security.Claims
+@using Microsoft.AspNetCore.Html
+
+@if (Model != null && Model.Any())
+{
+    <h5 class="mt-4 mb-3 text-secondary">Respuestas (@Model.Count())</h5>
+
+    @foreach (var comentario in Model)
+    {
+        <div id="comentario-@comentario.ComentarioId" class="mb-4 pt-2 border-top border-secondary">
+            <div class="d-flex position-relative">
+                <div class="me-3 pt-1">
+                    @if (!string.IsNullOrEmpty(comentario.PerfilURL))
+                    {
+                        <img src="@comentario.PerfilURL"
+                             alt="Perfil de @comentario.Nombre"
+                             class="rounded-circle"
+                             style="width: 30px; height: 30px; object-fit: cover;" />
+                    }
+                    else
+                    {
+                        <i class="bi bi-person-circle fs-3 text-muted"></i>
+                    }
+                </div>
+
+                <div class="flex-grow-1">
+                    <p class="mb-0">
+                        <a href="/Usuarios/PerfilPublico?usuarioId=@comentario.UsuarioId" class="text-decoration-none">
+                            <strong>@comentario.Nombre</strong>
+                        </a>
+                        @{
+                            var tiempoTranscurrido = DateTime.Now - comentario.FechaCreacion;
+                            string tiempoTexto;
+
+                            if (tiempoTranscurrido.TotalHours >= 24)
+                            {
+                                tiempoTexto = $"hace {Math.Round(tiempoTranscurrido.TotalDays)} días";
+                            }
+                            else if (tiempoTranscurrido.TotalHours >= 1)
+                            {
+                                tiempoTexto = $"hace {Math.Round(tiempoTranscurrido.TotalHours)} horas";
+                            }
+                            else
+                            {
+                                tiempoTexto = $"hace {Math.Max(1, Math.Round(tiempoTranscurrido.TotalMinutes))} minutos";
+                            }
+                        }
+                        <small class="text-muted">· @tiempoTexto</small>
+                    </p>
+                    <div id="comentario-texto-display-@comentario.ComentarioId">
+                        <p class="text-white">@comentario.TextoComentario</p>
+                    </div>
+
+                    <div id="comentario-texto-edit-@comentario.ComentarioId" class="d-none">
+                        <textarea id="texto-edit-@comentario.ComentarioId"
+                          class="form-control bg-light border-secondary mb-2"
+                          rows="3">@comentario.TextoComentario</textarea>
+
+                        <button type="button"
+                                onclick="guardarEdicionComentario(@comentario.ComentarioId, '@Url.Action("Editar", "Comentarios")')"
+                                class="btn btn-sm btn-success me-2">
+                            <i class="bi bi-save"></i> Guardar
+                        </button>
+                        <button type="button"
+                                onclick="cancelarEdicionComentario(@comentario.ComentarioId, '@comentario.TextoComentario')"
+                                class="btn btn-sm btn-secondary">
+                            <i class="bi bi-x"></i> Cancelar
+                        </button>
+                    </div>
+
+                </div>
+
+                @if (User.Identity.IsAuthenticated && comentario.UsuarioId == int.Parse(User.FindFirstValue(ClaimTypes.NameIdentifier) ?? "0"))
+                {
+                    <div class="dropdown position-absolute top-0 end-0">
+
+                        <button class="btn btn-sm"
+                                type="button"
+                                data-bs-toggle="dropdown"
+                                aria-expanded="false"
+                                title="Opciones">
+                            <i class="bi bi-three-dots-vertical"></i>
+                        </button>
+
+                        <ul class="dropdown-menu">
+                            <li>
+                                <a class="dropdown-item" href="#"
+                                   onclick="iniciarEdicionComentario(@comentario.ComentarioId); return false;">
+                                    <i class="bi bi-pencil me-2"></i> Editar
+                                </a>
+                            </li>
+                            <li>
+                                <form asp-controller="Comentarios"
+                                      asp-action="Borrar"
+                                      method="post"
+                                      asp-route-comentarioId="@comentario.ComentarioId">
+                                    <input type="hidden" name="returnUrl" value="@Context.Request.Path@Context.Request.QueryString" />
+                                    @Html.AntiForgeryToken()
+                                    <button type="submit"
+                                            class="dropdown-item text-danger"
+                                            onclick="return confirm('¿Estás seguro de que quieres eliminar este comentario?');">
+                                        <i class="bi bi-trash me-2"></i> Eliminar
+                                    </button>
+                                </form>
+                            </li>
+                        </ul>
+                    </div>
+                }
+            </div>
+
+        </div>
+    }
+}
+else
+{
+    <p class="text-center text-muted mt-3">Sé el primero en responder a esta reseña.</p>
+}
+
+<script>
+
+    function iniciarEdicionComentario(comentarioId) {
+        $('#comentario-texto-display-' + comentarioId).addClass('d-none');
+        $('#comentario-texto-edit-' + comentarioId).removeClass('d-none');
+
+        $('#comentario-' + comentarioId + ' .dropdown').addClass('d-none');
+
+        $('#texto-edit-' + comentarioId).focus();
+    }
+
+    function cancelarEdicionComentario(comentarioId, textoOriginal) {
+        $('#texto-edit-' + comentarioId).val(textoOriginal);
+
+        // Mostrar el texto original y ocultar la caja de edición
+        $('#comentario-texto-display-' + comentarioId).removeClass('d-none');
+        $('#comentario-texto-edit-' + comentarioId).addClass('d-none');
+        $('#comentario-' + comentarioId + ' .dropdown').removeClass('d-none');
+    }
+
+    function guardarEdicionComentario(comentarioId, url) {
+        var nuevoTexto = $('#texto-edit-' + comentarioId).val();
+
+        if (!nuevoTexto || nuevoTexto.trim() === '') {
+            alert('El comentario no puede estar vacío.');
+            return;
+        }
+
+        $.ajax({
+            type: "POST",
+            url: url, 
+            data: {
+                ComentarioId: comentarioId,
+                TextoComentario: nuevoTexto,
+                __RequestVerificationToken: $('[name="__RequestVerificationToken"]').val()
+            },
+            success: function(response) {
+
+                $('#comentario-texto-display-' + comentarioId + ' p').text(nuevoTexto);
+
+                $('#texto-edit-' + comentarioId).val(nuevoTexto);
+
+                cancelarEdicionComentario(comentarioId, nuevoTexto); 
+
+            },
+            error: function(xhr, status, error) {
+                alert('Hubo un error al actualizar el comentario.');
+            }
+        });
+    }
+</script>

@@ -1,0 +1,40 @@
+﻿@model LoginViewModel
+
+@{
+	ViewData["Title"] = "Crear Cuenta";
+
+}
+<div class="container mt-5 d-flex justify-content-center">
+	<div class="card card-pelicula mb-4 bg-transparent">
+		<div class="card-body">
+			<h2 class="card-title mb-3 text-center">Inicia Sesión</h2>
+			<p class="text-center text-muted mb-4">Accede a tu cuenta para que puedas realizar tus reseñas</p>
+
+			<div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+			<form asp-action="Login" method="post">
+
+			<div class="form-floating mb-3">
+					<input type="email" asp-for="Email" class="form-control form-placeholder-green" placeholder="Correo electrónico" id="Email" />
+					<label for="Email" class="text-black">Correo electrónico</label>
+				<span asp-validation-for="Email" class="text-danger small"></span>
+			</div>
+			<div class="form-floating mb-3">
+				<input type="password" asp-for="Password" class="form-control form-placeholder-green" placeholder="Contraseña" id="PasswordHash" />
+					<label for="PasswordHash" class="text-black">Contraseña</label>
+				<span asp-validation-for="Password" class="text-danger small"></span>
+			</div>
+
+				<div class="d-grid gap-2">
+					<button type="submit" class="btn btn-outline-success">Iniciar Sesión</button>
+					<a class="btn btn-outline-danger" asp-controller="Home" asp-action="Index">Cancelar</a>
+				</div>
+		</form>
+		</div>
+	</div>
+</div>
+
+
+@section Scripts {
+	<partial name="_ValidationScriptsPartial" />
+}

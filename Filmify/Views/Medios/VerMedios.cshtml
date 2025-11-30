@@ -1,0 +1,23 @@
+﻿@model dynamic
+@{
+    ViewData["Title"] = "Vista de Medios";
+}
+
+<h2 class="mb-4">Películas</h2>
+<div class="row">
+    @foreach (var p in Model.Peliculas)
+    {
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+            <div class="card h-100 bg-dark text-white">
+                <img src="https://image.tmdb.org/t/p/w500@(p["poster_path"] ?? "")" class="card-img-top" alt="@p["title"]">
+                <div class="card-body">
+                    <h5 class="card-title">@p["title"]</h5>
+                    <p class="card-text">@p["overview"]</p>
+                </div>
+                <div class="card-footer">
+                    <small class="text-muted">Estreno: @p["release_date"]</small>
+                </div>
+            </div>
+        </div>
+    }
+</div>

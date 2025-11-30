@@ -1,0 +1,65 @@
+﻿@model Filmify.Models.CrearResenaViewModel
+
+<div class="row">
+    <div class="col-12 text-center my-4">
+        <h2>Editar Reseña</h2>
+        <p class="lead text-muted">Para: @Model.TituloMedio (@Model.AnioLanzamiento)</p>
+    </div>
+</div>
+
+<div class="row">
+
+    <div class="col-md-4">
+        <div class="card mb-4 shadow-sm">
+            <img src="@Model.PosterUrl" class="card-img-top" alt="Póster de @Model.TituloMedio" style="height: auto; object-fit: cover;" />
+            <div class="card-body">
+                <h5 class="card-title">@Model.TituloMedio</h5>
+                <p class="card-text text-muted">@Model.Sinopsis</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-8">
+        <div class="card shadow-lg p-4">
+            <h4 class="mb-3">Modificar Tu Opinión</h4>
+
+            <form asp-action="Editar" asp-controller="Resenas" method="post">
+                @Html.AntiForgeryToken()
+                <input type="hidden" name="returnUrl" value="@Context.Request.Path@Context.Request.QueryString" />
+                <input type="hidden" asp-for="ResenaId" />
+
+                <input type="hidden" asp-for="MedioId" />
+
+                <div class="mb-3">
+                    <label class="form-label">Calificación (Haz click en las estrellas):</label>
+
+                    <div class="rating-stars">
+                        @for (int i = 5; i >= 1; i--)
+                        {
+                            <input type="radio"
+                                   id="rating-@i"
+                                   name="Calificacion"
+                                   value="@i"
+                                   @(i == Model.Calificacion ? "checked" : "") />
+                            <label for="rating-@i" title="@i estrellas"></label>
+                        }
+                    </div>
+
+                    <span asp-validation-for="Calificacion" class="text-danger"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="Texto" class="form-label">Tu Comentario:</label>
+                    <textarea asp-for="Texto" class="form-control" rows="8" placeholder="Escribe tu reseña aquí...">@Model.Texto</textarea>
+                    <span asp-validation-for="Texto" class="text-danger"></span>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-lg">Guardar Cambios</button>
+
+                <a asp-controller="Medios" asp-action="Detalles" asp-route-id="@Model.MedioId" class="btn btn-outline-secondary btn-lg">Cancelar</a>
+
+            </form>
+        </div>
+    </div>
+
+</div>
